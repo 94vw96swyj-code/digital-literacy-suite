@@ -1,5 +1,0 @@
-Job title:
-Company:
-Pay:
-Job ID:
-Hours:
